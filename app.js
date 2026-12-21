@@ -17,7 +17,7 @@
   $("races").innerHTML = d.races.map(function(r){
     var n=daysTo(r.date);
     var label = n>=0 ? n+" дн." : "позаду";
-    return '<div class="card"><div class="date">'+fmtDate(r.date)+'</div><h3>'+r.title+'</h3><div class="days">'+label+'</div><div class="detail">'+r.detail+'</div></div>';
+    return '<div class="card"><div class="date">'+fmtDate(r.date)+'</div><h3>'+r.title+'</h3><div class="days">'+label+'</div><div class="detail">'+r.detail+'</div><a class="btn" href="'+r.url+'" target="_blank" rel="noopener">Сайт</a></div>';
   }).join("");
 
   $("goals").innerHTML = d.goals.map(function(g){return "<li>"+g+"</li>"}).join("");
@@ -39,7 +39,12 @@
 
   var names={done:"виконано",todo:"заплановано",rest:"відпочинок"};
   $("plan").innerHTML = d.plan.map(function(p){
-    var res = p.result ? ' <span class="muted">· '+p.result+'</span>' : "";
-    return '<div class="row"><b>'+p.day+'</b><span>'+p.session+res+'</span><span class="badge '+p.status+'">'+names[p.status]+'</span></div>';
+    var wk = p.workouts.length ? p.workouts.map(function(w){
+      var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
+      return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
+    }).join("") : '<span class="muted">Повний відпочинок</span>';
+    var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
+    var res = p.result ? '<div class="muted res">'+p.result+'</div>' : "";
+    return '<div class="row"><b>'+p.day+'</b><div class="wks">'+wk+res+'</div><div>'+multi+'<span class="badge '+p.status+'">'+names[p.status]+'</span></div></div>';
   }).join("");
 })();
