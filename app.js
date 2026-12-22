@@ -1,10 +1,11 @@
 (function(){
   var d = window.DASHBOARD;
+  var A = window.ACTUAL || {generated:null,days:{},weeks:{}};
   var $ = function(id){return document.getElementById(id)};
   $("eyebrow").textContent = d.athlete.sport + " · " + d.athlete.location;
   $("title").textContent = d.athlete.name + ": підготовка до сезону 2027";
   $("sub").textContent = "Басейн " + d.athlete.pool + " · FTP " + d.athlete.ftp + " Вт · дашборд підготовки до чотирьох стартів";
-  $("updated").textContent = "Оновлено: " + d.athlete.updated;
+  $("updated").textContent = "Оновлено: " + (A.generated || d.athlete.updated);
 
   function fmtDate(s){var p=s.split("-");return p[2]+"."+p[1]+"."+p[0]}
   function daysTo(s){
@@ -38,13 +39,27 @@
   }).join("");
 
   var names={done:"виконано",todo:"заплановано",rest:"відпочинок"};
+  var kinds={swim:"Плавання",bike:"Вело",run:"Біг",strength:"Силове",other:"Інше"};
+  var yr = d.athlete.updated.slice(0,4);
+  function actualFor(p){
+    var m = p.day.match(/(\d\d)\.(\d\d)/);
+    return m ? (A.days[yr+"-"+m[2]+"-"+m[1]] || []) : [];
+  }
   $("plan").innerHTML = d.plan.map(function(p){
+    var acts = actualFor(p);
+    var status = p.status, result = p.result;
+    if (acts.length) {
+      status = "done";
+      result = acts.map(function(a){
+        return (kinds[a.type]||"Інше")+": "+a.minutes+" хв"+(a.km>0 ? ", "+String(a.km).replace(".",",")+" км" : "");
+      }).join("; ");
+    }
     var wk = p.workouts.length ? p.workouts.map(function(w){
       var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
       return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
     }).join("") : '<span class="muted">Повний відпочинок</span>';
     var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
-    var res = p.result ? '<div class="muted res">'+p.result+'</div>' : "";
-    return '<div class="row"><b>'+p.day+'</b><div class="wks">'+wk+res+'</div><div>'+multi+'<span class="badge '+p.status+'">'+names[p.status]+'</span></div></div>';
+    var res = result ? '<div class="muted res">'+result+'</div>' : "";
+    return '<div class="row"><b>'+p.day+'</b><div class="wks">'+wk+res+'</div><div>'+multi+'<span class="badge '+status+'">'+names[status]+'</span></div></div>';
   }).join("");
 })();
