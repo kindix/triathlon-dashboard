@@ -51,25 +51,56 @@
   var names={done:"виконано",todo:"заплановано",rest:"відпочинок"};
   var kinds={swim:"Плавання",bike:"Вело",run:"Біг",strength:"Силове",other:"Інше"};
   var yr = d.athlete.updated.slice(0,4);
+  var STORE = "tri-done";
+  function loadManual(){ try { return JSON.parse(localStorage.getItem(STORE) || "{}"); } catch(e) { return {}; } }
+  function saveManual(m){ try { localStorage.setItem(STORE, JSON.stringify(m)); } catch(e) {} }
+  function dayKey(p){ var m = p.day.match(/(\d\d)\.(\d\d)/); return m ? m[1]+"."+m[2] : p.day; }
   function actualFor(p){
     var m = p.day.match(/(\d\d)\.(\d\d)/);
     return m ? (A.days[yr+"-"+m[2]+"-"+m[1]] || []) : [];
   }
-  $("plan").innerHTML = d.plan.map(function(p){
-    var acts = actualFor(p);
-    var status = p.status, result = p.result;
-    if (acts.length) {
-      status = "done";
-      result = acts.map(function(a){
-        return (kinds[a.type]||"Інше")+": "+a.minutes+" хв"+(a.km>0 ? ", "+String(a.km).replace(".",",")+" км" : "");
-      }).join("; ");
-    }
-    var wk = p.workouts.length ? p.workouts.map(function(w){
-      var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
-      return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
-    }).join("") : '<span class="muted">Повний відпочинок</span>';
-    var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
-    var res = result ? '<div class="muted res">'+result+'</div>' : "";
-    return '<div class="row"><b>'+p.day+'</b><div class="wks">'+wk+res+'</div><div>'+multi+'<span class="badge '+status+'">'+names[status]+'</span></div></div>';
-  }).join("");
+  function renderPlan(){
+    var now = new Date();
+    var todayKey = ("0"+now.getDate()).slice(-2)+"."+("0"+(now.getMonth()+1)).slice(-2);
+    var manual = loadManual();
+    $("plan").innerHTML = d.plan.map(function(p){
+      var key = dayKey(p);
+      var acts = actualFor(p);
+      var garmin = acts.length > 0;
+      var isManual = !garmin && !!manual[key] && p.workouts.length > 0;
+      var status = p.status, result = p.result;
+      if (garmin) {
+        status = "done";
+        result = acts.map(function(a){
+          return (kinds[a.type]||"Інше")+": "+a.minutes+" хв"+(a.km>0 ? ", "+String(a.km).replace(".",",")+" км" : "");
+        }).join("; ");
+      } else if (isManual) {
+        status = "done";
+        result = result || "Позначено вручну";
+      } else if (status === "done" && !p.result) {
+        status = "todo";
+      }
+      var wk = p.workouts.length ? p.workouts.map(function(w){
+        var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
+        return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
+      }).join("") : '<span class="muted">Повний відпочинок</span>';
+      var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
+      var tag = key === todayKey ? '<span class="today-tag">СЬОГОДНІ</span>' : "";
+      var res = result ? '<div class="muted res">'+result+'</div>' : "";
+      var btn = "";
+      if (p.workouts.length && !garmin) {
+        btn = '<button class="mark'+(isManual ? ' on' : '')+'" data-day="'+key+'">'+(isManual ? 'Скасувати' : '✓ Виконано')+'</button>';
+      }
+      return '<div class="row'+(tag ? ' today' : '')+'"><div class="daycell"><b>'+p.day+'</b>'+tag+multi+'</div><div class="wks">'+wk+res+'</div><div class="stat"><span class="badge '+status+'">'+names[status]+'</span>'+btn+'</div></div>';
+    }).join("");
+  }
+  $("plan").addEventListener("click", function(e){
+    var b = e.target.closest("button.mark");
+    if (!b) return;
+    var m = loadManual(), k = b.getAttribute("data-day");
+    if (m[k]) delete m[k]; else m[k] = true;
+    saveManual(m);
+    renderPlan();
+  });
+  renderPlan();
 })();
