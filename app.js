@@ -2,9 +2,10 @@
   var d = window.DASHBOARD;
   var A = window.ACTUAL || {generated:null,days:{},weeks:{}};
   var $ = function(id){return document.getElementById(id)};
-  $("eyebrow").textContent = d.athlete.sport + " · " + d.athlete.location;
-  $("title").textContent = d.athlete.name + ": підготовка до сезону 2027";
-  $("sub").textContent = "Басейн " + d.athlete.pool + " · FTP " + d.athlete.ftp + " Вт · дашборд підготовки до чотирьох стартів";
+  $("eyebrow").textContent = d.athlete.sport + " · " + d.athlete.location + " · Басейн " + d.athlete.pool;
+  $("title").textContent = "Дорога до повної дистанції з тріатлону";
+  $("sub").textContent = d.athlete.name + ", 37 років";
+  $("target").textContent = "Завдання: FTP 3,07 → 3,44";
   $("updated").textContent = "Оновлено: " + (A.generated || d.athlete.updated);
 
   function fmtDate(s){var p=s.split("-");return p[2]+"."+p[1]+"."+p[0]}
