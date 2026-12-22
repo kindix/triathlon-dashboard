@@ -1,7 +1,12 @@
 (function(){
   var d = window.DASHBOARD;
   var A = window.ACTUAL || {generated:null,days:{},weeks:{}};
+  A.days = A.days || {};
+  ["races","goals","weeks","plan","rules","checkpoints"].forEach(function(k){ d[k] = d[k] || []; });
   var $ = function(id){return document.getElementById(id)};
+  function hideIfEmpty(id, arr){
+    if (!arr.length) { var s = $(id).closest("section, div.two-col > div"); if (s) s.style.display = "none"; }
+  }
   $("eyebrow").textContent = d.athlete.sport + " · " + d.athlete.location + " · Басейн " + d.athlete.pool;
   $("title").textContent = "Дорога до повної дистанції з тріатлону";
   $("sub").textContent = d.athlete.name + ", 37 років";
@@ -25,6 +30,9 @@
   $("goals").innerHTML = d.goals.map(function(g){return "<li>"+g+"</li>"}).join("");
   $("rules").innerHTML = d.rules.map(function(g){return "<li>"+g+"</li>"}).join("");
   $("checkpoints").innerHTML = d.checkpoints.map(function(c){return "<li><b>"+fmtDate(c.date)+"</b> — "+c.text+"</li>"}).join("");
+  hideIfEmpty("goals", d.goals);
+  hideIfEmpty("rules", d.rules);
+  hideIfEmpty("checkpoints", d.checkpoints);
 
   $("weeks").innerHTML = d.weeks.map(function(w){
     var total = w.swim+w.bike+w.run+w.strength;
@@ -38,6 +46,7 @@
       '<div class="legend"><span><i class="z12"></i>Z1–Z2 ≈ '+z.z12+'%</span><span><i class="z3"></i>Z3 ≈ '+z.z3+'%</span><span><i class="z45"></i>Z4–Z5 ≈ '+z.z45+'%</span></div>'+
       '<p class="muted">'+w.note+' Зони приблизні.</p></div>';
   }).join("");
+  hideIfEmpty("weeks", d.weeks);
 
   var names={done:"виконано",todo:"заплановано",rest:"відпочинок"};
   var kinds={swim:"Плавання",bike:"Вело",run:"Біг",strength:"Силове",other:"Інше"};
