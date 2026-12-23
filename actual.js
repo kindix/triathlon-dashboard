@@ -1,5 +1,5 @@
 window.ACTUAL = {
-  "generated": "2026-12-23",
+  "generated": "2026-12-23 17:45",
   "days": {
     "2026-12-20": [
       {
@@ -34,6 +34,15 @@ window.ACTUAL = {
         "km": 2.8,
         "avg_hr": 135
       }
+    ],
+    "2026-12-23": [
+      {
+        "type": "bike",
+        "title": "Тисменицький район Шосейні велогонки",
+        "minutes": 50,
+        "km": 22.19,
+        "avg_hr": 123
+      }
     ]
   },
   "weeks": {
@@ -46,9 +55,9 @@ window.ACTUAL = {
       "other": 0
     },
     "2026-12-21": {
-      "sessions": 3,
+      "sessions": 4,
       "swim": 61,
-      "bike": 0,
+      "bike": 50,
       "run": 30,
       "strength": 20,
       "other": 0
