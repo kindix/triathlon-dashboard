@@ -1,5 +1,5 @@
 window.ACTUAL = {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "days": {
     "2026-12-20": [
       {
