@@ -37,6 +37,18 @@ def fetch_rows(sheet):
     return list(csv.DictReader(io.StringIO(text)))
 
 
+def sync_time():
+    try:
+        rows = fetch_rows("Meta")
+    except Exception:
+        return ""
+    for r in rows:
+        v = (r.get("synced_at") or "").strip()
+        if re.match(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}", v):
+            return v[:16]
+    return ""
+
+
 def num(v):
     try:
         return float(str(v).replace(",", "."))
@@ -77,7 +89,7 @@ def main():
         w[group] += minutes
 
     out = {
-        "generated": now.strftime("%Y-%m-%d"),
+        "generated": sync_time(),
         "days": dict(sorted(days.items())),
         "weeks": dict(sorted(weeks.items())),
     }

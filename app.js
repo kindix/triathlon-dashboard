@@ -10,9 +10,7 @@
   $("eyebrow").textContent = d.athlete.location;
   $("title").textContent = "Дорога до повної дистанції з тріатлону";
   $("target").textContent = "Завдання: FTP 3,07 → 3,44 · Пороговий біг 4:05 · Порогове плавання 1:36";
-  var upd = d.athlete.updated;
-  if (A.generated && A.generated > upd) upd = A.generated;
-  $("updated").textContent = "Оновлено: " + upd;
+  $("updated").textContent = "Дані Garmin оновлено: " + (A.generated || "ще немає даних");
 
   function fmtDate(s){var p=s.split("-");return p[2]+"."+p[1]+"."+p[0]}
   function daysTo(s){
