@@ -2,8 +2,7 @@ name: Update training data
 
 on:
   schedule:
-    - cron: "0 21 * * *"
-    - cron: "0 22 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
