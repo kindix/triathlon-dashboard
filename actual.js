@@ -1,5 +1,5 @@
 window.ACTUAL = {
-  "generated": "2026-12-23 17:45",
+  "generated": "2026-12-24 06:38",
   "days": {
     "2026-12-20": [
       {
@@ -43,6 +43,15 @@ window.ACTUAL = {
         "km": 22.19,
         "avg_hr": 123
       }
+    ],
+    "2026-12-24": [
+      {
+        "type": "run",
+        "title": "Тисменицький район - 6:20:100",
+        "minutes": 35,
+        "km": 5.36,
+        "avg_hr": 140
+      }
     ]
   },
   "weeks": {
@@ -55,10 +64,10 @@ window.ACTUAL = {
       "other": 0
     },
     "2026-12-21": {
-      "sessions": 4,
+      "sessions": 5,
       "swim": 61,
       "bike": 50,
-      "run": 30,
+      "run": 65,
       "strength": 20,
       "other": 0
     }
