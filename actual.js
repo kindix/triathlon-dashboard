@@ -1,5 +1,5 @@
 window.ACTUAL = {
-  "generated": "2026-12-24 06:38",
+  "generated": "2026-12-24 08:43",
   "days": {
     "2026-12-20": [
       {
@@ -51,6 +51,13 @@ window.ACTUAL = {
         "minutes": 35,
         "km": 5.36,
         "avg_hr": 140
+      },
+      {
+        "type": "strength",
+        "title": "ВІІТ",
+        "minutes": 21,
+        "km": 0.0,
+        "avg_hr": 93
       }
     ]
   },
@@ -64,11 +71,11 @@ window.ACTUAL = {
       "other": 0
     },
     "2026-12-21": {
-      "sessions": 5,
+      "sessions": 6,
       "swim": 61,
       "bike": 50,
       "run": 65,
-      "strength": 20,
+      "strength": 41,
       "other": 0
     }
   }
