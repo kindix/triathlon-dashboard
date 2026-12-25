@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Дорога до повної дистанції з тріатлону</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="analytics.css">
 </head>
 <body>
 <header class="hero">
@@ -27,6 +28,11 @@
     <h2>Тижневий обсяг, хвилин</h2>
     <div class="grid two" id="weeks"></div>
   </section>
+  <section id="analytics">
+    <h2>Аналітика Garmin</h2>
+    <div class="an-bar"><div class="tabs" id="an-tabs"></div><div class="range" id="an-range"></div></div>
+    <div id="an-body"></div>
+  </section>
   <section>
     <h2>План 21–27 грудня</h2>
     <div class="legend2"><span class="chip wk-swim">Плавання</span><span class="chip wk-bike">Велосипед</span><span class="chip wk-run">Біг</span><span class="chip wk-strength">Силове</span></div>
@@ -40,8 +46,10 @@
 <footer class="wrap foot">
   <p id="updated"></p>
 </footer>
+<div class="tip" id="tip"></div>
 <script src="data.js"></script>
 <script src="actual.js"></script>
 <script src="app.js"></script>
+<script src="analytics.js"></script>
 </body>
 </html>
