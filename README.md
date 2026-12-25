@@ -5,12 +5,6 @@
 ## Запуск локально
 Відкрий `index.html` у браузері.
 
-## Публікація на Cloudflare Pages
-1. Залий усі файли в публічний репозиторій GitHub (наприклад, `triathlon-dashboard`).
-2. У Cloudflare Pages: Create project, Connect to Git, вибери репозиторій.
-3. Build command: залиш порожнім. Build output directory: `/` (корінь).
-4. Після кожного коміту сайт оновлюється автоматично.
-
 ## Що оновлювати
 Усе в `data.js`: старти, цілі, тижневі обсяги, план і правила.
 
