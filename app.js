@@ -68,8 +68,7 @@
       }
       var wk = p.workouts.length ? p.workouts.map(function(w){
         var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
-        var why = w.why ? '<p class="why" style="margin:0;padding:0 14px 12px;font-size:13px;color:#3b4f72"><b>Чому так:</b> '+w.why+'</p>' : "";
-        return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol>'+why+'</details>';
+        return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
       }).join("") : '<span class="muted">Повний відпочинок</span>';
       var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
       var tag = key === todayKey ? '<span class="today-tag">СЬОГОДНІ</span>' : "";
@@ -77,9 +76,6 @@
       var badge = names[status] ? '<span class="badge '+status+'">'+names[status]+'</span>' : "";
       return '<div class="row'+(tag ? ' today' : '')+'"><div class="daycell"><b>'+p.day+'</b>'+tag+multi+'</div><div class="wks">'+wk+res+'</div><div class="stat">'+badge+'</div></div>';
     }).join("");
-    if (d.weekNote && $("plan")) {
-      $("plan").insertAdjacentHTML("beforebegin", '<div class="card" style="margin:0 0 12px"><h3>Чому так збудований тиждень</h3><p style="margin:6px 0 0;font-size:14px;color:#3b4f72">'+d.weekNote+'</p></div>');
-    }
   }
   renderPlan();
 })();
