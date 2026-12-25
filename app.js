@@ -32,13 +32,14 @@
   hideIfEmpty("checkpoints", d.checkpoints);
 
   $("weeks").innerHTML = d.weeks.map(function(w){
-    var total = w.swim+w.bike+w.run+w.strength;
+    var endurance = w.swim+w.bike+w.run;
+    var total = endurance+w.strength;
     function seg(v,c){return '<span class="'+c+'" style="width:'+(v/total*100).toFixed(1)+'%"></span>'}
     var z=w.zones;
     return '<div class="card"><h3>'+w.label+'</h3>'+
-      '<div class="total">'+fmtTime(total)+'</div><div class="muted">'+(w.breakdown || (w.sessions+' сесій'))+'</div>'+
+      '<div class="total">'+fmtTime(endurance)+'</div><div class="muted">без силових · '+(w.breakdown || (w.sessions+' сесій'))+'</div>'+
       '<div class="bar">'+seg(w.swim,"c-swim")+seg(w.bike,"c-bike")+seg(w.run,"c-run")+seg(w.strength,"c-str")+'</div>'+
-      '<div class="legend"><span><i class="c-swim"></i>плавання '+w.swim+'</span><span><i class="c-bike"></i>вело '+w.bike+'</span><span><i class="c-run"></i>біг '+w.run+'</span><span><i class="c-str"></i>силове '+w.strength+'</span></div>'+
+      '<div class="legend"><span><i class="c-swim"></i>плавання '+w.swim+'</span><span><i class="c-bike"></i>вело '+w.bike+'</span><span><i class="c-run"></i>біг '+w.run+'</span><span><i class="c-str"></i>силове '+w.strength+' (окремо)</span></div>'+
       '<div class="bar" style="margin-top:14px"><span class="z12" style="width:'+z.z12+'%"></span><span class="z3" style="width:'+z.z3+'%"></span><span class="z45" style="width:'+z.z45+'%"></span></div>'+
       '<div class="legend"><span><i class="z12"></i>Z1–Z2 ≈ '+z.z12+'%</span><span><i class="z3"></i>Z3 ≈ '+z.z3+'%</span><span><i class="z45"></i>Z4–Z5 ≈ '+z.z45+'%</span></div></div>';
   }).join("");
@@ -67,7 +68,8 @@
       }
       var wk = p.workouts.length ? p.workouts.map(function(w){
         var steps = w.steps.map(function(s){return "<li>"+s+"</li>"}).join("");
-        return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol></details>';
+        var why = w.why ? '<p class="why" style="margin:0;padding:0 14px 12px;font-size:13px;color:#3b4f72"><b>Чому так:</b> '+w.why+'</p>' : "";
+        return '<details class="wk wk-'+w.type+'"><summary><span>'+w.title+'</span><span class="min">'+w.minutes+' хв</span></summary><ol>'+steps+'</ol>'+why+'</details>';
       }).join("") : '<span class="muted">Повний відпочинок</span>';
       var multi = p.workouts.length>1 ? '<span class="badge two">2 тренування</span>' : "";
       var tag = key === todayKey ? '<span class="today-tag">СЬОГОДНІ</span>' : "";
@@ -75,6 +77,9 @@
       var badge = names[status] ? '<span class="badge '+status+'">'+names[status]+'</span>' : "";
       return '<div class="row'+(tag ? ' today' : '')+'"><div class="daycell"><b>'+p.day+'</b>'+tag+multi+'</div><div class="wks">'+wk+res+'</div><div class="stat">'+badge+'</div></div>';
     }).join("");
+    if (d.weekNote && $("plan")) {
+      $("plan").insertAdjacentHTML("beforebegin", '<div class="card" style="margin:0 0 12px"><h3>Чому так збудований тиждень</h3><p style="margin:6px 0 0;font-size:14px;color:#3b4f72">'+d.weekNote+'</p></div>');
+    }
   }
   renderPlan();
 })();
