@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-26 04:20",
+ "generated": "2026-12-26 09:30",
  "days": {
   "2026-12-20": [
    {
@@ -175,6 +175,89 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2026-12-26": [
+   {
+    "type": "run",
+    "kind": "running",
+    "title": "Тисменицький район Біг",
+    "time": "08:30",
+    "minutes": 13,
+    "km": 1.97,
+    "avg_hr": 152,
+    "max_hr": 160,
+    "calories": 145,
+    "avg_power": 237,
+    "norm_power": 239,
+    "aerobic_te": 2.2,
+    "anaerobic_te": 0.0,
+    "load": 32.0,
+    "pace_s": 410,
+    "cadence": 179,
+    "swolf": null,
+    "elev": 10,
+    "zones": [
+     0.1,
+     5.1,
+     8.3,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "swim",
+    "kind": "lap_swimming",
+    "title": "Плавання в басейні",
+    "time": "07:46",
+    "minutes": 40,
+    "km": 1.62,
+    "avg_hr": 141,
+    "max_hr": 167,
+    "calories": 326,
+    "avg_power": null,
+    "norm_power": null,
+    "aerobic_te": 2.4,
+    "anaerobic_te": 0.5,
+    "load": 48.0,
+    "pace_s": 119,
+    "cadence": 23,
+    "swolf": 41,
+    "elev": null,
+    "zones": [
+     4.5,
+     17.8,
+     16.5,
+     0.5,
+     0
+    ]
+   },
+   {
+    "type": "swim",
+    "kind": "lap_swimming",
+    "title": "Плавання в басейні",
+    "time": "07:06",
+    "minutes": 32,
+    "km": 1.2,
+    "avg_hr": 148,
+    "max_hr": 196,
+    "calories": 312,
+    "avg_power": null,
+    "norm_power": null,
+    "aerobic_te": 2.8,
+    "anaerobic_te": 0.8,
+    "load": 66.0,
+    "pace_s": 105,
+    "cadence": 26,
+    "swolf": 38,
+    "elev": null,
+    "zones": [
+     0.8,
+     8.4,
+     16.9,
+     2.8,
+     1.7
+    ]
+   }
   ]
  },
  "weeks": {
@@ -187,10 +270,10 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-21": {
-   "sessions": 6,
-   "swim": 61,
+   "sessions": 9,
+   "swim": 133,
    "bike": 50,
-   "run": 65,
+   "run": 78,
    "strength": 41,
    "other": 0
   }
@@ -383,35 +466,35 @@ window.ACTUAL = {
    "training_status": "MAINTAINING_2"
   },
   "2026-12-26": {
-   "sleep_h": null,
-   "sleep_score": null,
-   "deep_min": null,
-   "light_min": null,
-   "rem_min": null,
-   "awake_min": null,
-   "hrv_avg": null,
-   "resting_hr": 56.0,
-   "bb_high": 60.0,
+   "sleep_h": 8.2,
+   "sleep_score": 90.0,
+   "deep_min": 80.0,
+   "light_min": 328.0,
+   "rem_min": 84.0,
+   "awake_min": 4.0,
+   "hrv_avg": 65.0,
+   "resting_hr": 51.0,
+   "bb_high": 100.0,
    "bb_low": 52.0,
-   "bb_wake": null,
-   "stress_avg": 15.0,
-   "steps": null,
+   "bb_wake": 100.0,
+   "stress_avg": 13.0,
+   "steps": 3966.0,
    "sleep_need_h": 7.83,
-   "hrv_weekly_avg": null,
-   "hrv_base_low": null,
-   "hrv_base_high": null,
+   "hrv_weekly_avg": 52.0,
+   "hrv_base_low": 42.0,
+   "hrv_base_high": 85.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": null,
-   "chronic_load": null,
-   "load_ratio": null,
-   "vo2max_run": null,
-   "vo2max_bike": null,
-   "hrv_status": null,
-   "bed_time": null,
-   "wake_time": null,
+   "acute_load": 431.0,
+   "chronic_load": 313.0,
+   "load_ratio": 1.3,
+   "vo2max_run": 50.0,
+   "vo2max_bike": 51.7,
+   "hrv_status": "BALANCED",
+   "bed_time": "22:01",
+   "wake_time": "06:17",
    "readiness_level": null,
-   "training_status": null
+   "training_status": "PRODUCTIVE_2"
   }
  }
 };
