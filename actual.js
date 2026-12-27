@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-27 09:14",
+ "generated": "2026-12-27 16:36",
  "days": {
   "2026-12-20": [
    {
@@ -537,17 +537,17 @@ window.ACTUAL = {
    "bb_high": 97.0,
    "bb_low": 33.0,
    "bb_wake": 96.0,
-   "stress_avg": 11.0,
-   "steps": 275.0,
+   "stress_avg": 21.0,
+   "steps": 1267.0,
    "sleep_need_h": 7.0,
    "hrv_weekly_avg": 60.0,
    "hrv_base_low": 42.0,
    "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": 360.0,
-   "chronic_load": 305.0,
-   "load_ratio": 1.1,
+   "acute_load": 442.0,
+   "chronic_load": 320.0,
+   "load_ratio": 1.3,
    "vo2max_run": 50.0,
    "vo2max_bike": 51.7,
    "hrv_status": "BALANCED",
