@@ -31,17 +31,33 @@
   hideIfEmpty("goals", d.goals);
   hideIfEmpty("checkpoints", d.checkpoints);
 
-  $("weeks").innerHTML = d.weeks.map(function(w){
+  function isCurrentWeek(label){
+    var m = label.match(/(\d\d)(?:\.(\d\d))?\s*[–-]\s*(\d\d)\.(\d\d)/);
+    if (!m) return false;
+    var y = +d.athlete.updated.slice(0,4), now = new Date();
+    var d1 = +m[1], d2 = +m[3], m2 = +m[4], m1 = m[2] ? +m[2] : m2;
+    for (var dy = -1; dy <= 1; dy++) {
+      var s = new Date(y+dy, m1-1, d1);
+      var e = new Date(y+dy+(m1>m2?1:0), m2-1, d2, 23, 59, 59);
+      if (now >= s && now <= e) return true;
+    }
+    return false;
+  }
+  var curIdx = -1;
+  d.weeks.forEach(function(w,i){ if (isCurrentWeek(w.label)) curIdx = i; });
+  if (curIdx < 0) curIdx = d.weeks.length - 1;
+
+  $("weeks").innerHTML = d.weeks.map(function(w,i){
     var endurance = w.swim+w.bike+w.run;
     var total = endurance+w.strength;
     function seg(v,c){return '<span class="'+c+'" style="width:'+(v/total*100).toFixed(1)+'%"></span>'}
     var z=w.zones;
-    return '<div class="card"><h3>'+w.label+'</h3>'+
-      '<div class="total">'+fmtTime(endurance)+'</div><div class="muted">без силових · '+(w.breakdown || (w.sessions+' сесій'))+'</div>'+
+    return '<details class="card wcard"'+(i===curIdx ? ' open' : '')+'><summary><span>'+w.label+'</span><span class="wsum">'+fmtTime(endurance)+'</span></summary><div class="wbody">'+
+      '<div class="muted">без силових · '+(w.breakdown || (w.sessions+' сесій'))+'</div>'+
       '<div class="bar">'+seg(w.swim,"c-swim")+seg(w.bike,"c-bike")+seg(w.run,"c-run")+seg(w.strength,"c-str")+'</div>'+
       '<div class="legend"><span><i class="c-swim"></i>плавання '+w.swim+'</span><span><i class="c-bike"></i>вело '+w.bike+'</span><span><i class="c-run"></i>біг '+w.run+'</span><span><i class="c-str"></i>силове '+w.strength+' (окремо)</span></div>'+
       '<div class="bar" style="margin-top:14px"><span class="z12" style="width:'+z.z12+'%"></span><span class="z3" style="width:'+z.z3+'%"></span><span class="z45" style="width:'+z.z45+'%"></span></div>'+
-      '<div class="legend"><span><i class="z12"></i>Z1–Z2 ≈ '+z.z12+'%</span><span><i class="z3"></i>Z3 ≈ '+z.z3+'%</span><span><i class="z45"></i>Z4–Z5 ≈ '+z.z45+'%</span></div></div>';
+      '<div class="legend"><span><i class="z12"></i>Z1–Z2 ≈ '+z.z12+'%</span><span><i class="z3"></i>Z3 ≈ '+z.z3+'%</span><span><i class="z45"></i>Z4–Z5 ≈ '+z.z45+'%</span></div></div></details>';
   }).join("");
   hideIfEmpty("weeks", d.weeks);
 
