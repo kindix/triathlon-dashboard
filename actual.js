@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-27 02:47",
+ "generated": "2026-12-27 09:14",
  "days": {
   "2026-12-20": [
    {
@@ -258,6 +258,35 @@ window.ACTUAL = {
      1.7
     ]
    }
+  ],
+  "2026-12-27": [
+   {
+    "type": "bike",
+    "kind": "indoor_cycling",
+    "title": "Велотренажер у залі",
+    "time": "07:55",
+    "minutes": 76,
+    "km": 34.06,
+    "avg_hr": 128,
+    "max_hr": 147,
+    "calories": 748,
+    "avg_power": 141,
+    "norm_power": 144,
+    "aerobic_te": 3.0,
+    "anaerobic_te": 0.0,
+    "load": 64.0,
+    "pace_s": null,
+    "cadence": 81,
+    "swolf": null,
+    "elev": null,
+    "zones": [
+     16.0,
+     56.7,
+     0,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -270,9 +299,9 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-21": {
-   "sessions": 9,
+   "sessions": 10,
    "swim": 133,
-   "bike": 50,
+   "bike": 126,
    "run": 78,
    "strength": 41,
    "other": 0
@@ -497,35 +526,35 @@ window.ACTUAL = {
    "training_status": "PRODUCTIVE_2"
   },
   "2026-12-27": {
-   "sleep_h": null,
-   "sleep_score": null,
-   "deep_min": null,
-   "light_min": null,
-   "rem_min": null,
-   "awake_min": null,
-   "hrv_avg": null,
-   "resting_hr": 54.0,
-   "bb_high": 42.0,
+   "sleep_h": 8.52,
+   "sleep_score": 77.0,
+   "deep_min": 25.0,
+   "light_min": 400.0,
+   "rem_min": 86.0,
+   "awake_min": 14.0,
+   "hrv_avg": 65.0,
+   "resting_hr": 52.0,
+   "bb_high": 97.0,
    "bb_low": 33.0,
-   "bb_wake": null,
-   "stress_avg": 13.0,
-   "steps": null,
+   "bb_wake": 96.0,
+   "stress_avg": 11.0,
+   "steps": 275.0,
    "sleep_need_h": 7.0,
-   "hrv_weekly_avg": null,
-   "hrv_base_low": null,
-   "hrv_base_high": null,
+   "hrv_weekly_avg": 60.0,
+   "hrv_base_low": 42.0,
+   "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": null,
-   "chronic_load": null,
-   "load_ratio": null,
-   "vo2max_run": null,
-   "vo2max_bike": null,
-   "hrv_status": null,
-   "bed_time": null,
-   "wake_time": null,
+   "acute_load": 360.0,
+   "chronic_load": 305.0,
+   "load_ratio": 1.1,
+   "vo2max_run": 50.0,
+   "vo2max_bike": 51.7,
+   "hrv_status": "BALANCED",
+   "bed_time": "22:19",
+   "wake_time": "07:04",
    "readiness_level": null,
-   "training_status": null
+   "training_status": "PRODUCTIVE_2"
   }
  }
 };
