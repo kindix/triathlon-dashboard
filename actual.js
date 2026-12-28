@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-28 01:52",
+ "generated": "2026-12-28 06:50",
  "days": {
   "2026-12-20": [
    {
@@ -287,6 +287,35 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2026-12-28": [
+   {
+    "type": "run",
+    "kind": "running",
+    "title": "Тисменицький район Біг",
+    "time": "05:46",
+    "minutes": 36,
+    "km": 5.35,
+    "avg_hr": 139,
+    "max_hr": 149,
+    "calories": 365,
+    "avg_power": 237,
+    "norm_power": 238,
+    "aerobic_te": 2.6,
+    "anaerobic_te": 0.0,
+    "load": 49.0,
+    "pace_s": 404,
+    "cadence": 176,
+    "swolf": null,
+    "elev": 14,
+    "zones": [
+     0.7,
+     35.2,
+     0,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -304,6 +333,14 @@ window.ACTUAL = {
    "bike": 126,
    "run": 78,
    "strength": 41,
+   "other": 0
+  },
+  "2026-12-28": {
+   "sessions": 1,
+   "swim": 0,
+   "bike": 0,
+   "run": 36,
+   "strength": 0,
    "other": 0
   }
  },
@@ -557,35 +594,35 @@ window.ACTUAL = {
    "training_status": "PRODUCTIVE_2"
   },
   "2026-12-28": {
-   "sleep_h": null,
-   "sleep_score": null,
-   "deep_min": null,
-   "light_min": null,
-   "rem_min": null,
-   "awake_min": null,
-   "hrv_avg": null,
-   "resting_hr": 58.0,
-   "bb_high": 24.0,
+   "sleep_h": 6.99,
+   "sleep_score": 70.0,
+   "deep_min": 14.0,
+   "light_min": 321.0,
+   "rem_min": 85.0,
+   "awake_min": 31.0,
+   "hrv_avg": 62.0,
+   "resting_hr": 54.0,
+   "bb_high": 74.0,
    "bb_low": 21.0,
-   "bb_wake": null,
-   "stress_avg": 26.0,
-   "steps": null,
+   "bb_wake": 74.0,
+   "stress_avg": 13.0,
+   "steps": 7232.0,
    "sleep_need_h": 7.83,
-   "hrv_weekly_avg": null,
-   "hrv_base_low": null,
-   "hrv_base_high": null,
+   "hrv_weekly_avg": 61.0,
+   "hrv_base_low": 42.0,
+   "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": null,
-   "chronic_load": null,
-   "load_ratio": null,
-   "vo2max_run": null,
-   "vo2max_bike": null,
-   "hrv_status": null,
-   "bed_time": null,
-   "wake_time": null,
+   "acute_load": 432.0,
+   "chronic_load": 324.0,
+   "load_ratio": 1.3,
+   "vo2max_run": 49.8,
+   "vo2max_bike": 51.7,
+   "hrv_status": "BALANCED",
+   "bed_time": "22:01",
+   "wake_time": "05:32",
    "readiness_level": null,
-   "training_status": null
+   "training_status": "PRODUCTIVE_2"
   }
  }
 };
