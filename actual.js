@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-28 08:29",
+ "generated": "2026-12-28 17:36",
  "days": {
   "2026-12-20": [
    {
@@ -315,6 +315,33 @@ window.ACTUAL = {
      0,
      0
     ]
+   },
+   {
+    "type": "strength",
+    "kind": "hiit",
+    "title": "ВІІТ",
+    "time": "15:39",
+    "minutes": 18,
+    "km": 0.0,
+    "avg_hr": 102,
+    "max_hr": 125,
+    "calories": 85,
+    "avg_power": null,
+    "norm_power": null,
+    "aerobic_te": 0.3,
+    "anaerobic_te": 0.0,
+    "load": 4.0,
+    "pace_s": null,
+    "cadence": null,
+    "swolf": null,
+    "elev": null,
+    "zones": [
+     10.3,
+     0.2,
+     0,
+     0,
+     0
+    ]
    }
   ]
  },
@@ -336,11 +363,11 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-28": {
-   "sessions": 1,
+   "sessions": 2,
    "swim": 0,
    "bike": 0,
    "run": 36,
-   "strength": 0,
+   "strength": 18,
    "other": 0
   }
  },
@@ -605,16 +632,16 @@ window.ACTUAL = {
    "bb_high": 74.0,
    "bb_low": 21.0,
    "bb_wake": 74.0,
-   "stress_avg": 13.0,
-   "steps": 7232.0,
+   "stress_avg": 21.0,
+   "steps": 12808.0,
    "sleep_need_h": 7.83,
    "hrv_weekly_avg": 61.0,
    "hrv_base_low": 42.0,
    "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": 432.0,
-   "chronic_load": 324.0,
+   "acute_load": 436.0,
+   "chronic_load": 325.0,
    "load_ratio": 1.3,
    "vo2max_run": 49.8,
    "vo2max_bike": 51.7,
