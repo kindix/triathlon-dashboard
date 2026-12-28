@@ -7,7 +7,7 @@ window.DASHBOARD = {
     location: "Івано-Франківськ",
     ftp: 221,
     pool: "25 м",
-    updated: "2026-12-27 09:50"
+    updated: "2026-12-28 06:35"
   },
   races: [
     { date: "2027-02-28", title: "Дуатлон", detail: "Хмельницький: 1000/5", url: "https://archive.timingevents.com/events/25180119" },
@@ -20,7 +20,7 @@ window.DASHBOARD = {
       zones: { z12: 85, z3: 10, z45: 5 } },
     { label: "21–27.12 (факт)", sessions: 9, breakdown: "2 плавання + 2 вело + 3 біги + 2 силові = 9", swim: 133, bike: 127, run: 79, strength: 41,
       zones: { z12: 85, z3: 10, z45: 5 } },
-    { label: "28.12–03.01", sessions: 8, breakdown: "1 плавання + 2 вело + 3 біги + 2 силові = 8", swim: 80, bike: 160, run: 95, strength: 40,
+    { label: "28.12–03.01", sessions: 9, breakdown: "2 плавання + 2 вело + 3 біги + 2 силові = 9", swim: 140, bike: 160, run: 95, strength: 40,
       zones: { z12: 82, z3: 10, z45: 8 } }
   ],
   plan: [
@@ -29,7 +29,8 @@ window.DASHBOARD = {
       STRENGTH ] },
     { day: "Вт 29.12", status: "todo", workouts: [
       { type: "bike", title: "Вело на станку: 2×10 хв", minutes: 60, steps: ["12 хв розминка Z1–Z2, 110–150 Вт", "10 хв по 175–185 Вт, каденс 85–95", "5 хв легко, до 130 Вт", "10 хв по 175–185 Вт", "10 хв Z2, 125–150 Вт", "13 хв заминка, до 120 Вт"] } ] },
-    { day: "Ср 30.12", status: "rest", workouts: [] },
+    { day: "Ср 30.12", status: "todo", workouts: [
+      { type: "swim", title: "Плавання: техніка й сила (2700–2800 м)", minutes: 60, steps: ["400 м розминка, легко", "400 м вправи", "800 м: ласти, великі лопатки", "500 м: малі лопатки, колобашка", "300 м: координація, без інвентарю", "300–400 м вільно, заминка"] } ] },
     { day: "Чт 31.12", status: "todo", workouts: [
       { type: "run", title: "Біг Z2 + прискорення", minutes: 45, steps: ["10 хв легко, пульс до 135", "6×(20 с прискорення + 1 хв 40 с легко) = 12 хв", "18 хв Z2, пульс до 140", "5 хв заминка"] },
       STRENGTH ] },
