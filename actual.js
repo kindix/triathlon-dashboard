@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-27 21:46",
+ "generated": "2026-12-28 01:52",
  "days": {
   "2026-12-20": [
    {
@@ -535,10 +535,10 @@ window.ACTUAL = {
    "hrv_avg": 65.0,
    "resting_hr": 52.0,
    "bb_high": 97.0,
-   "bb_low": 25.0,
+   "bb_low": 17.0,
    "bb_wake": 96.0,
-   "stress_avg": 33.0,
-   "steps": 3033.0,
+   "stress_avg": 37.0,
+   "steps": 3113.0,
    "sleep_need_h": 7.0,
    "hrv_weekly_avg": 60.0,
    "hrv_base_low": 42.0,
@@ -555,6 +555,37 @@ window.ACTUAL = {
    "wake_time": "07:04",
    "readiness_level": null,
    "training_status": "PRODUCTIVE_2"
+  },
+  "2026-12-28": {
+   "sleep_h": null,
+   "sleep_score": null,
+   "deep_min": null,
+   "light_min": null,
+   "rem_min": null,
+   "awake_min": null,
+   "hrv_avg": null,
+   "resting_hr": 58.0,
+   "bb_high": 24.0,
+   "bb_low": 21.0,
+   "bb_wake": null,
+   "stress_avg": 26.0,
+   "steps": null,
+   "sleep_need_h": 7.83,
+   "hrv_weekly_avg": null,
+   "hrv_base_low": null,
+   "hrv_base_high": null,
+   "readiness": null,
+   "recovery_h": null,
+   "acute_load": null,
+   "chronic_load": null,
+   "load_ratio": null,
+   "vo2max_run": null,
+   "vo2max_bike": null,
+   "hrv_status": null,
+   "bed_time": null,
+   "wake_time": null,
+   "readiness_level": null,
+   "training_status": null
   }
  }
 };
