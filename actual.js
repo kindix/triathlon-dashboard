@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-29 05:34",
+ "generated": "2026-12-29 06:54",
  "days": {
   "2026-12-20": [
    {
@@ -343,6 +343,35 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2026-12-29": [
+   {
+    "type": "bike",
+    "kind": "indoor_cycling",
+    "title": "Велотренажер у залі",
+    "time": "05:41",
+    "minutes": 60,
+    "km": 26.89,
+    "avg_hr": 132,
+    "max_hr": 157,
+    "calories": 600,
+    "avg_power": 143,
+    "norm_power": 153,
+    "aerobic_te": 3.1,
+    "anaerobic_te": 0.0,
+    "load": 73.0,
+    "pace_s": null,
+    "cadence": 81,
+    "swolf": null,
+    "elev": null,
+    "zones": [
+     13.8,
+     37.0,
+     7.6,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -363,9 +392,9 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-28": {
-   "sessions": 2,
+   "sessions": 3,
    "swim": 0,
-   "bike": 0,
+   "bike": 60,
    "run": 36,
    "strength": 18,
    "other": 0
@@ -663,19 +692,19 @@ window.ACTUAL = {
    "bb_high": 89.0,
    "bb_low": 51.0,
    "bb_wake": 89.0,
-   "stress_avg": 15.0,
-   "steps": 137.0,
+   "stress_avg": 21.0,
+   "steps": 507.0,
    "sleep_need_h": 7.33,
    "hrv_weekly_avg": 60.0,
    "hrv_base_low": 42.0,
    "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": 357.0,
-   "chronic_load": 319.0,
-   "load_ratio": 1.1,
+   "acute_load": 450.0,
+   "chronic_load": 336.0,
+   "load_ratio": 1.3,
    "vo2max_run": 49.8,
-   "vo2max_bike": 51.7,
+   "vo2max_bike": 54.5,
    "hrv_status": "BALANCED",
    "bed_time": "21:16",
    "wake_time": "05:26",
