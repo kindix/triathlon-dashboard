@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-30 08:23",
+ "generated": "2026-12-30 17:08",
  "days": {
   "2026-12-20": [
    {
@@ -372,6 +372,35 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2026-12-30": [
+   {
+    "type": "swim",
+    "kind": "lap_swimming",
+    "title": "Плавання в басейні",
+    "time": "12:07",
+    "minutes": 54,
+    "km": 2.7,
+    "avg_hr": 126,
+    "max_hr": 163,
+    "calories": 353,
+    "avg_power": null,
+    "norm_power": null,
+    "aerobic_te": 2.0,
+    "anaerobic_te": 0.1,
+    "load": 25.0,
+    "pace_s": 106,
+    "cadence": 22,
+    "swolf": 36,
+    "elev": null,
+    "zones": [
+     21.6,
+     23.8,
+     5.6,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -392,8 +421,8 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-28": {
-   "sessions": 3,
-   "swim": 0,
+   "sessions": 4,
+   "swim": 54,
    "bike": 60,
    "run": 36,
    "strength": 18,
@@ -723,17 +752,17 @@ window.ACTUAL = {
    "bb_high": 73.0,
    "bb_low": 27.0,
    "bb_wake": 73.0,
-   "stress_avg": 19.0,
-   "steps": 640.0,
+   "stress_avg": 23.0,
+   "steps": 7693.0,
    "sleep_need_h": 7.17,
    "hrv_weekly_avg": 59.0,
    "hrv_base_low": 42.0,
    "hrv_base_high": 84.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": 377.0,
-   "chronic_load": 327.0,
-   "load_ratio": 1.1,
+   "acute_load": 409.0,
+   "chronic_load": 333.0,
+   "load_ratio": 1.2,
    "vo2max_run": 49.8,
    "vo2max_bike": 54.5,
    "hrv_status": "BALANCED",
