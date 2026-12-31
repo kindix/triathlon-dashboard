@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2026-12-30 23:23",
+ "generated": "2026-12-31 06:18",
  "days": {
   "2026-12-20": [
    {
@@ -401,6 +401,35 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2026-12-31": [
+   {
+    "type": "run",
+    "kind": "running",
+    "title": "Тисменицький район Біг",
+    "time": "05:40",
+    "minutes": 35,
+    "km": 5.0,
+    "avg_hr": 137,
+    "max_hr": 154,
+    "calories": 341,
+    "avg_power": 229,
+    "norm_power": 231,
+    "aerobic_te": 2.4,
+    "anaerobic_te": 0.0,
+    "load": 42.0,
+    "pace_s": 418,
+    "cadence": 175,
+    "swolf": null,
+    "elev": 14,
+    "zones": [
+     0.5,
+     33.7,
+     0.4,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -421,10 +450,10 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-28": {
-   "sessions": 4,
+   "sessions": 5,
    "swim": 54,
    "bike": 60,
-   "run": 36,
+   "run": 71,
    "strength": 18,
    "other": 0
   }
@@ -750,10 +779,10 @@ window.ACTUAL = {
    "hrv_avg": 52.0,
    "resting_hr": 53.0,
    "bb_high": 73.0,
-   "bb_low": 20.0,
+   "bb_low": 18.0,
    "bb_wake": 73.0,
-   "stress_avg": 30.0,
-   "steps": 10244.0,
+   "stress_avg": 33.0,
+   "steps": 10412.0,
    "sleep_need_h": 7.17,
    "hrv_weekly_avg": 59.0,
    "hrv_base_low": 42.0,
@@ -770,6 +799,37 @@ window.ACTUAL = {
    "wake_time": "06:19",
    "readiness_level": null,
    "training_status": "PRODUCTIVE_2"
+  },
+  "2026-12-31": {
+   "sleep_h": 7.43,
+   "sleep_score": 71.0,
+   "deep_min": 48.0,
+   "light_min": 358.0,
+   "rem_min": 40.0,
+   "awake_min": 23.0,
+   "hrv_avg": 43.0,
+   "resting_hr": 57.0,
+   "bb_high": 56.0,
+   "bb_low": 25.0,
+   "bb_wake": 56.0,
+   "stress_avg": 21.0,
+   "steps": 6677.0,
+   "sleep_need_h": 7.33,
+   "hrv_weekly_avg": 56.0,
+   "hrv_base_low": 42.0,
+   "hrv_base_high": 84.0,
+   "readiness": null,
+   "recovery_h": null,
+   "acute_load": 391.0,
+   "chronic_load": 336.0,
+   "load_ratio": 1.1,
+   "vo2max_run": 49.8,
+   "vo2max_bike": 54.5,
+   "hrv_status": "BALANCED",
+   "bed_time": "21:36",
+   "wake_time": "05:25",
+   "readiness_level": null,
+   "training_status": "MAINTAINING_2"
   }
  }
 };
