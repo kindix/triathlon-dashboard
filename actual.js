@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2027-01-01 10:18",
+ "generated": "2027-01-01 19:24",
  "days": {
   "2026-12-20": [
    {
@@ -843,8 +843,8 @@ window.ACTUAL = {
    "bb_high": 35.0,
    "bb_low": 5.0,
    "bb_wake": 35.0,
-   "stress_avg": 43.0,
-   "steps": 19.0,
+   "stress_avg": 39.0,
+   "steps": 2516.0,
    "sleep_need_h": 7.0,
    "hrv_weekly_avg": 55.0,
    "hrv_base_low": 42.0,
