@@ -1,5 +1,5 @@
 window.ACTUAL = {
- "generated": "2027-01-02 01:37",
+ "generated": "2027-01-02 09:15",
  "days": {
   "2026-12-20": [
    {
@@ -430,6 +430,35 @@ window.ACTUAL = {
      0
     ]
    }
+  ],
+  "2027-01-02": [
+   {
+    "type": "swim",
+    "kind": "lap_swimming",
+    "title": "Плавання в басейні",
+    "time": "07:10",
+    "minutes": 84,
+    "km": 3.75,
+    "avg_hr": 127,
+    "max_hr": 153,
+    "calories": 523,
+    "avg_power": null,
+    "norm_power": null,
+    "aerobic_te": 2.2,
+    "anaerobic_te": 0.0,
+    "load": 32.0,
+    "pace_s": 111,
+    "cadence": 25,
+    "swolf": 39,
+    "elev": null,
+    "zones": [
+     29.2,
+     47.0,
+     5.0,
+     0,
+     0
+    ]
+   }
   ]
  },
  "weeks": {
@@ -450,8 +479,8 @@ window.ACTUAL = {
    "other": 0
   },
   "2026-12-28": {
-   "sessions": 5,
-   "swim": 54,
+   "sessions": 6,
+   "swim": 138,
    "bike": 60,
    "run": 71,
    "strength": 18,
@@ -840,11 +869,11 @@ window.ACTUAL = {
    "awake_min": 35.0,
    "hrv_avg": 44.0,
    "resting_hr": 57.0,
-   "bb_high": 35.0,
+   "bb_high": 37.0,
    "bb_low": 5.0,
    "bb_wake": 35.0,
-   "stress_avg": 35.0,
-   "steps": 8821.0,
+   "stress_avg": 34.0,
+   "steps": 8832.0,
    "sleep_need_h": 7.0,
    "hrv_weekly_avg": 55.0,
    "hrv_base_low": 42.0,
@@ -863,35 +892,35 @@ window.ACTUAL = {
    "training_status": "MAINTAINING_2"
   },
   "2027-01-02": {
-   "sleep_h": null,
-   "sleep_score": null,
-   "deep_min": null,
-   "light_min": null,
-   "rem_min": null,
-   "awake_min": null,
-   "hrv_avg": null,
-   "resting_hr": null,
-   "bb_high": null,
-   "bb_low": null,
-   "bb_wake": null,
-   "stress_avg": null,
-   "steps": null,
+   "sleep_h": 7.6,
+   "sleep_score": 83.0,
+   "deep_min": 54.0,
+   "light_min": 332.0,
+   "rem_min": 70.0,
+   "awake_min": 4.0,
+   "hrv_avg": 50.0,
+   "resting_hr": 57.0,
+   "bb_high": 83.0,
+   "bb_low": 37.0,
+   "bb_wake": 83.0,
+   "stress_avg": 18.0,
+   "steps": 1393.0,
    "sleep_need_h": 7.33,
-   "hrv_weekly_avg": null,
-   "hrv_base_low": null,
-   "hrv_base_high": null,
+   "hrv_weekly_avg": 53.0,
+   "hrv_base_low": 42.0,
+   "hrv_base_high": 83.0,
    "readiness": null,
    "recovery_h": null,
-   "acute_load": null,
-   "chronic_load": null,
-   "load_ratio": null,
-   "vo2max_run": null,
-   "vo2max_bike": null,
-   "hrv_status": null,
-   "bed_time": null,
-   "wake_time": null,
+   "acute_load": 293.0,
+   "chronic_load": 327.0,
+   "load_ratio": 0.8,
+   "vo2max_run": 49.8,
+   "vo2max_bike": 54.5,
+   "hrv_status": "BALANCED",
+   "bed_time": "22:41",
+   "wake_time": "06:21",
    "readiness_level": null,
-   "training_status": null
+   "training_status": "MAINTAINING_2"
   }
  }
 };
