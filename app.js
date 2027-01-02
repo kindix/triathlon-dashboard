@@ -3,6 +3,8 @@
   var A = window.ACTUAL || {generated:null,days:{},weeks:{}};
   A.days = A.days || {};
   ["races","goals","weeks","plan","checkpoints"].forEach(function(k){ d[k] = d[k] || []; });
+  var planDates = {"Пн 28.12":"2026-12-28","Вт 29.12":"2026-12-29","Ср 30.12":"2026-12-30","Чт 31.12":"2026-12-31","Пт 01.01":"2027-01-01","Сб 02.01":"2027-01-02","Нд 03.01":"2027-01-03"};
+  d.plan.forEach(function(p){ if (!p.date) p.date = planDates[p.day] || null; });
   var $ = function(id){return document.getElementById(id)};
   function hideIfEmpty(id, arr){
     if (!arr.length) { var s = $(id).closest("section, div.two-col > div"); if (s) s.style.display = "none"; }
@@ -63,17 +65,14 @@
 
   var names={todo:"заплановано",rest:"відпочинок"};
   var kinds={swim:"Плавання",bike:"Вело",run:"Біг",strength:"Силове",other:"Інше"};
-  var yr = d.athlete.updated.slice(0,4);
-  function dayKey(p){ var m = p.day.match(/(\d\d)\.(\d\d)/); return m ? m[1]+"."+m[2] : p.day; }
   function actualFor(p){
-    var m = p.day.match(/(\d\d)\.(\d\d)/);
-    return m ? (A.days[yr+"-"+m[2]+"-"+m[1]] || []) : [];
+    return p.date ? (A.days[p.date] || []) : [];
   }
   function renderPlan(){
     var now = new Date();
-    var todayKey = ("0"+now.getDate()).slice(-2)+"."+("0"+(now.getMonth()+1)).slice(-2);
+    var todayKey = now.getFullYear()+"-"+("0"+(now.getMonth()+1)).slice(-2)+"-"+("0"+now.getDate()).slice(-2);
     $("plan").innerHTML = d.plan.map(function(p){
-      var key = dayKey(p);
+      var key = p.date;
       var acts = actualFor(p);
       var status = p.status, result = p.result;
       if (acts.length > 0) {
